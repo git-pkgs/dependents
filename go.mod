@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/git-pkgs/brief v0.16.0
-	github.com/git-pkgs/clone v0.7.6
+	github.com/git-pkgs/clone v0.7.8
 	github.com/git-pkgs/enrichment v0.7.5
 )
 
