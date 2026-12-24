@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/git-pkgs/brief v0.16.0
-	github.com/git-pkgs/clone v0.7.8
+	github.com/git-pkgs/clone v0.8.0
 	github.com/git-pkgs/enrichment v0.7.5
 )
 
@@ -21,7 +21,7 @@ require (
 	github.com/git-pkgs/magic v0.6.0 // indirect
 	github.com/git-pkgs/manifests v0.14.0 // indirect
 	github.com/git-pkgs/pom v0.1.8 // indirect
-	github.com/git-pkgs/purl v0.2.1 // indirect
+	github.com/git-pkgs/purl v0.3.0 // indirect
 	github.com/git-pkgs/registries v0.13.2 // indirect
 	github.com/git-pkgs/roles v0.1.3 // indirect
 	github.com/git-pkgs/spdx v0.3.6 // indirect
